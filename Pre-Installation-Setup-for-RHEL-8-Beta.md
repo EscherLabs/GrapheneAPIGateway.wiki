@@ -46,9 +46,12 @@ These are the key configuration steps, per the recommendations.  All of these ar
 6. On the Configuration page select the "Root Password' icon to open the dialog page.  Set the root password.
 7. On the Configuration page select the "User Creation" icon to open the dialog page.  Create a non-root (administrative) user, being sure to make that user an administrator by clicking on the select box.
 
-After the installation has finished, you will need to reboot -- remember to remove the installation media (physical or virtual).  On initial boot you will need to accept a license agreement.
+After the installation has finished, you will need to reboot -- remember to remove the installation media (physical or virtual).  On initial boot you will need to accept the license agreement:
+* During initial boot, you will probably see an "Initial Setup" page with a "License Information" icon on it.  If you have not yet accepted the license agreement, that icon will be commented with "License not accepted".  Click on the icon.
+* You should be directed to a "License Information page with the actual License Agreement text and an "I accept" checkbox.  If you accept the terms of the License Agreement, click on the checkbox to mark it and then click on the "Done" button.
+* Click on the "Finish Configuration" button to finish the initial boot process.
 
-You will also be offered the option to register your software during this first boot procedure.
+If you were not offered the option to register your software during this initial boot procedure, you can do so with a command-line tool after the system is running.
 
 
 ## System Registration
