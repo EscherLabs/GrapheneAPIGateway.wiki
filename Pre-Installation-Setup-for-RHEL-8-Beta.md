@@ -48,6 +48,8 @@ These are the key configuration steps, per the recommendations.  All of these ar
 
 After the installation has finished, you will need to reboot -- remember to remove the installation media (physical or virtual).  On initial boot you will need to accept a license agreement.
 
+You will also be offered the option to register your software during this first boot procedure.
+
 
 ## System Registration
 Red Hat offers its software on a subscription model.  This is why you need a "Red Hat Developer Subscription" to download RHEL 8 Beta.  You will also need to use developer subscription to register your new installation.  Only a registered installation can download updates or additional software from Red Hat.
