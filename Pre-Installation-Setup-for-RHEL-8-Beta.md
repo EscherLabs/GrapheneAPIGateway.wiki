@@ -16,7 +16,7 @@ Note very well that the Beta version is available for **development purposes onl
 
 To get the software, visit the webpage at the link above.
 
-If you do not already have a Red Hat Developer Subscription, you will need to get one.  There should be a link for this purpose on the webpage.  The subscription is free of cost, but is required, both to download and to register RHEL 8 Beta.
+**If you do not already have a Red Hat Developer Subscription, you will need to get one.**  There should be a link for this purpose on the webpage.  The subscription is free of cost, but is required, both to download and to register RHEL 8 Beta after installation.
 
 Select one of the two options for download, based on the computer that you plan to run RHEL 8 Beta on.  Both versions require a 64-bit architecture; you need to choose based on processor type -- Intel architecture (x86_64) or RISC (ARM 64) architecture.  Click on the appropriate download link to begin downloading an ISO image of the software.
 
@@ -29,6 +29,10 @@ Red Hat has already provided fairly good documentation for how to install RHEL 8
 * [RHEL 8 VirtualBox Quick Install](https://developers.redhat.com/rhel8/install-rhel8-vbox)
 
 Note well that the recommended type of base installation **Workstation**.  Other required software to support server functions can be added after the initial install.
+
+Here is another useful link, describing how to do what RedHat considers a "standard" installation, though this is for the non-beta, licensed version of RHEL 8:
+[PERFORMING A STANDARD RHEL INSTALLATION](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/performing_a_standard_rhel_installation/index)
+
 
 ### Configuration during installation
 The Red Hat instructions in the links above will allow you to set up a generic "plain vanilla" version of the software that should be adequate to get you started for development purposes.  For either a physical or VirtualBox installation, the suggested configuration options during installation are essentially the same.  Additional software packages can be added post-install.
@@ -44,8 +48,11 @@ These are the key configuration steps, per the recommendations.  All of these ar
 
 After the installation has finished, you will need to reboot -- remember to remove the installation media (physical or virtual).  On initial boot you will need to accept a license agreement.
 
+
 ## System Registration
 Red Hat offers its software on a subscription model.  This is why you need a "Red Hat Developer Subscription" to download RHEL 8 Beta.  You will also need to use developer subscription to register your new installation.  Only a registered installation can download updates or additional software from Red Hat.
 
 You must register your new installation over the network, and will need to have administrator privileges on the new installation.  You use a command line tool named "subscription-manager" to actually do the registration.
+
+
 
