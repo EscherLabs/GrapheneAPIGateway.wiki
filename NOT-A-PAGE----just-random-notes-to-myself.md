@@ -2,3 +2,9 @@ The APP_KEY value is created during installation
 
 In Graphene installation, copying the composer.phar file is fine, but sudo may not be able to find it because it is not part of the sudo "secure_path" variable.  Either edit the secure_path (sudo visudo) or use the full pathname to find composer: ``sudo /usr/local/bin/composer install``
 
+In Graphene installation, ``sudo /usr/local/bin/composer install``, has a warning message: "Package phpunit/phpunit-moc-objects is abandoned, you should avoid using it.  No replacement was suggested.
+
+In Graphene installation, I am going to not use ServerName for now.
+
+After Graphene installation, running services mysqld and apachectl both seem OK but when I try to start a web browser on localhost, I get a permissions error.  This is entirely an SELinux thing, when php tries to write to the laravel.log file.  SELinux says /usr/sbin/php-fpm tries to write to the logs: `You need to change the label on 'logs'` `semanage fcontext -a -t httpd_sys_rw_content_t 'logs'` `restorecon -v 'logs'`
+
