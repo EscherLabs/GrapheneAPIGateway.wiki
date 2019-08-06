@@ -60,11 +60,19 @@ Red Hat offers its software on a subscription model.  This is why you need a "Re
 You must register your new installation over the network, and will need to have administrator privileges on the new installation.  You use a command line tool named "subscription-manager" to actually do the registration.  Using the subscription-manager requires root privileges.
 
 In a terminal window, using sudo (or as the root user), and where "your-username" and "your-password" are your Redhat Developer username and password, type the command: 
-
 ``
  sudo subscription-manager register --username your-username --password your-password
 ``
+If all goes well you should see a success message, including something like "The system has been registered with ID..." and the registered system name (basically the hostname of your computer).
 
+After having successfully registered, you will have to "attach" your developer subscription to the newly registered system (the "auto" action is the default):
+``
+  sudo subscription-manager attach --auto
+``
+If all goes well with this step, you should see a success message including something like "Status: Subscribed" within it.
+
+At this point you should be able to update your system, using the dnf or yum command.
+***
 
 
 
