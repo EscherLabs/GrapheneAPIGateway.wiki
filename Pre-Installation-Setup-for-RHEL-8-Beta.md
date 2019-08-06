@@ -57,7 +57,14 @@ If you were not offered the option to register your software during this initial
 ## System Registration
 Red Hat offers its software on a subscription model.  This is why you need a "Red Hat Developer Subscription" to download RHEL 8 Beta.  You will also need to use developer subscription to register your new installation.  Only a registered installation can download updates or additional software from Red Hat.
 
-You must register your new installation over the network, and will need to have administrator privileges on the new installation.  You use a command line tool named "subscription-manager" to actually do the registration.
+You must register your new installation over the network, and will need to have administrator privileges on the new installation.  You use a command line tool named "subscription-manager" to actually do the registration.  Using the subscription-manager requires root privileges.
+
+In a terminal window, using sudo (or as the root user), and where "your-username" and "your-password" are your Redhat Developer username and password, type the command: 
+
+``
+ sudo subscription-manager register --username your-username --password your-password
+``
+
 
 
 
