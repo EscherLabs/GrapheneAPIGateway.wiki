@@ -1,0 +1,1 @@
+The APP_KEY value is created during installation
