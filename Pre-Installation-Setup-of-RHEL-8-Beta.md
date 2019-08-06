@@ -1,4 +1,4 @@
-# Pre-Installation Setup for RHEL 8 Beta
+# Pre-Installation Setup of RHEL 8 Beta
 
 At this time we suggest that you install Graphene on the Red Hat Enterprise Linux 8 (beta release) operating system (commonly referred to as "RHEL 8 Beta").  There are several reasons for this:
 * it supports the necessary versions of PHP and associated libraries required for Graphene
