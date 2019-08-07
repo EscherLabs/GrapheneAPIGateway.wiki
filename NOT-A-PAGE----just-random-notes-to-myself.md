@@ -10,3 +10,6 @@ After Graphene installation, running services mysqld and apachectl both seem OK 
 
 SELINUX IS ENABLED BY DEFAULT IN RHEL INSTALLATION, it appears!  To avoid dealing with this pain in the neck, I am going to simply disable SELinux security by editing the `/etc/selinux/config` file to set SELINUX to disabled (need to reboot server).  In order to avoid hang on startup I interrupted boot (press the "e" key) and edited the boot command starting with "linux" to add "selinux=0" at the end (that is, I edited the kernel command in grub).  Then just to be sure after boot completed I touched an autolabel file `sudo touch /.autorelabel` which some sources suggest, though this seems to have already been created for me.
 
+RHEL 8 beta does not seem to install printing service by default.  After disabling SELinux, I ran `sudo yum install cups` and `sudo service cups start` (which redirected to `/bin/systemctl start cups.service`) followed by `sudo systemctl status cups.service` to make sure it was running.  
+
+After CUPS service was running I used the Activities page (Gnome) to search for printer -- go to Settings > Printers.  Added a printer by IP address.  Set up a generic Postscript printer and that seemed to work well (physical Ricoh MP C3503) but setting up a Ricoh PDF printer did not seem to work as well (did not print test page, but did print an actual PDF file).
