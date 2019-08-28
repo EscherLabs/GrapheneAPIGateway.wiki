@@ -31,7 +31,7 @@ php artisan install
 # Only do this stuff if you are installing the app on a local machine
 ### Serve Application
 ```shell
-php -S localhost:8000 -t public
+php -S localhost:8001 -t public
 ```
 
 # Ignore All the stuff below unless you're using an actual webserver
