@@ -11,4 +11,4 @@ This video goes through an abridged installation process for installing Graphene
 
 Note: This video assumes that you have already installed PHP/mySQL/composer, and all composer dependencies.  For the complete instructions, you can follow along with [this tutorial](https://github.com/EscherLabs/GrapheneAPIGateway/wiki/Installing-GrapheneAPIGateway)
 
-<a href="https://www.youtube.com/watch?v=5C_bhi6ENis"><img width="600" src="https://img.youtube.com/vi/5C_bhi6ENis/maxresdefault.jpg"></a>
+<a href="https://www.youtube.com/watch?v=T8WGSASQrOg"><img width="600" src="https://img.youtube.com/vi/T8WGSASQrOg/maxresdefault.jpg"></a>
