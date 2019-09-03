@@ -5,6 +5,7 @@ Use the index provided to navigate the textual tutorials, or reference the video
 |Table of Contents|
 |-----------------|
 |[Installing GrapheneAPIGateway (Local Developer)](#install)|
+|[High Level Structure of the GrapheneAPIGateway](#structure)|
 |[GrapheneAPIGateway Hello World Example](#hello_world)|
 |[CRUD Functions (Against a database) with GrapheneAPIGateway](#crud_example)|
 
@@ -15,6 +16,11 @@ This video goes through an abridged installation process for installing Graphene
 > Note: This video assumes that you have already installed PHP/mySQL/composer, and all composer dependencies.  For the complete instructions, you can follow along with [this tutorial](https://github.com/EscherLabs/GrapheneAPIGateway/wiki/Installing-GrapheneAPIGateway)
 
 <a href="https://www.youtube.com/watch?v=T8WGSASQrOg"><img width="600" src="https://img.youtube.com/vi/T8WGSASQrOg/maxresdefault.jpg"></a>
+
+### <a name="structure"></a>High Level Structure of the GrapheneAPIGateway
+This is a high level overview of the way the GrapheneAPIGateway is structured.
+
+<a href="https://www.youtube.com/watch?v=BKwd_xG9vEA"><img width="600" src="https://img.youtube.com/vi/BKwd_xG9vEA/maxresdefault.jpg"></a>
 
 ### <a name="hello_world"></a>GrapheneAPIGateway Hello World Example
 Introduction to building APIs using the GrapheneAPIGateway.
